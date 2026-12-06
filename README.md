@@ -30,7 +30,7 @@ The dataset is used to explore business performance and identify trends across d
 - **Tableau:** Dashboard development and data visualization.
 - **Microsoft Excel:** Dataset storage and data source.
 
-## 📈 Key Performance Indicators (KPIs)
+## Key Performance Indicators (KPIs)
 
 The project focuses on business performance metrics such as:
 
@@ -39,7 +39,7 @@ The project focuses on business performance metrics such as:
 - Total Quantity Sold
 - Number of Orders
 
-## 📊 Dashboard Features
+## Dashboard Features
 
 - Interactive sales performance visualizations.
 - Sales and profitability analysis.
@@ -48,9 +48,9 @@ The project focuses on business performance metrics such as:
 - Data filtering and exploration (where available).
 - Visual representation of key business metrics.
 
-## 🖼️ Dashboard Preview
+## Dashboard Preview
 
-[Sales Performance Dashboard]
+Sales Performance Dashboard
 
 ## Key Business Insights
 
